@@ -3,4 +3,20 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  --font: "Roboto", sans-serif;
+
+  --color-btn-blue: #008BFE;
+  --color-primary: #ffffff;
+  --color-primary-inverted: #000000;
+
+}
+
+body {
+  font-family: var(--font);
+  display: grid;
+
+  place-items: center;
+
+  height: 100vh;
+
 }

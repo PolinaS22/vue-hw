@@ -1,10 +1,10 @@
 <script setup>
-const date = new Date();
+import Button from "./components/Button.vue";
 </script>
 
 <template>
   <div>
-    <p>{{ date }}</p>
+    <Button>Начать игру</Button>
   </div>
 </template>
 
